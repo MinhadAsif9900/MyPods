@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pod_black">#000000</color>
+    <color name="pod_surface">#121212</color>
+    <color name="pod_red">#FF1A1A</color>
+    <color name="pod_red_dark">#B30000</color>
+    <color name="pod_text_primary">#FFFFFF</color>
+    <color name="pod_text_secondary">#9E9E9E</color>
+</resources>
